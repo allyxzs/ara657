@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="18" fill="#3d4438"/>
+  <!-- régua no topo -->
+  <rect x="24" y="22" width="192" height="20" fill="#e4d5ae" stroke="#8a7648" stroke-width="2"/>
+  <path d="M34 22v9M54 22v13M74 22v9M94 22v13M114 22v9M134 22v13M154 22v9M174 22v13M194 22v9" stroke="#8a7648" stroke-width="2"/>
+  <!-- colunas de ferro -->
+  <rect x="30" y="52" width="18" height="140" rx="4" fill="#2b2f28" stroke="#171a15" stroke-width="2"/>
+  <rect x="192" y="52" width="18" height="140" rx="4" fill="#2b2f28" stroke="#171a15" stroke-width="2"/>
+  <!-- lâmina diagonal -->
+  <polygon points="48,58 192,58 192,96 48,146" fill="#c9d1d4" stroke="#6e7a7e" stroke-width="2"/>
+  <polygon points="48,138 192,90 192,96 48,146" fill="#ffffff"/>
+  <!-- pilha de papel na mesa -->
+  <g stroke="#a5936a" stroke-width="1.5">
+    <rect x="66" y="168" width="108" height="10" fill="#efe4c8"/>
+    <rect x="62" y="178" width="108" height="10" fill="#f7f1de"/>
+    <rect x="66" y="188" width="108" height="10" fill="#efe4c8"/>
+  </g>
+  <rect x="58" y="198" width="124" height="10" fill="#565d4e" stroke="#22271f" stroke-width="2"/>
+  <!-- alavanca -->
+  <line x1="206" y1="150" x2="226" y2="84" stroke="#2b2f28" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="228" cy="78" r="13" fill="#9c3d2e" stroke="#5d2417" stroke-width="3"/>
+  <circle cx="206" cy="152" r="9" fill="#d9b96a" stroke="#6e5620" stroke-width="2.5"/>
+</svg>
