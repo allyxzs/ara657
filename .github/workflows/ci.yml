@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara657
+          ./bin/ara657 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística e presets
+        run: |
+          ./bin/ara657 demo
+          ./bin/ara657 presets
+      - name: Comando principal no exemplo
+        run: |
+          ./bin/ara657 plano exemplo/colecao.json
+          ./bin/ara657 redimensionar exemplo/colecao.json --saida /tmp/ara657-exemplo
+          test -f /tmp/ara657-exemplo/relatorio.json
+          test -f /tmp/ara657-exemplo/por-do-sol.ppm
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara657 grafico > /tmp/ara657-grafico.svg
+          diff assets/grafico.svg /tmp/ara657-grafico.svg
