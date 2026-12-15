@@ -1,0 +1,24 @@
+{
+  "arquivos": [
+    {
+      "arquivo": "por-do-sol.ppm",
+      "nome": "por-do-sol.ppm"
+    },
+    {
+      "arquivo": "retrato.ppm",
+      "nome": "retrato.ppm"
+    },
+    {
+      "arquivo": "alvo-cinza.pgm",
+      "nome": "alvo-cinza.pgm"
+    },
+    {
+      "arquivo": "listras.ppm",
+      "nome": "listras.ppm"
+    }
+  ],
+  "interpolacao": "bilinear",
+  "modo": "preencher",
+  "permitirAmpliar": false,
+  "preset": "instagram-quadrado"
+}
